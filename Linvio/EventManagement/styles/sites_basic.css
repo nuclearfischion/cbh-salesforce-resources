@@ -450,7 +450,7 @@ img.evt_add_to_ical_icon {
 }
 .evt_fees_table > tbody > tr > td,
 .evt_fees_table > thead > tr > th {
-  padding: 4px;
+  padding: .8rem;
   vertical-align: top;
 }
 .evt_fees_table > tbody > tr {
