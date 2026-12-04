@@ -107,7 +107,13 @@
 
     /* Quick Events */
     #evt_quickevent_ticket_info_box {
-        padding: 0;
+        padding: 0 !important;
+    }
+    .evt_fees_table > tbody > tr > td, .evt_fees_table > thead > tr > th {
+        padding: .4rem !important;
+    }
+    body select.css-select {
+        padding: 6px 24px 6px 6px !important;
     }
 
 }
