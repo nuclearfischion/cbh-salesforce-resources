@@ -118,5 +118,9 @@
     box-shadow:none; 
     }
 
+    /* Quick Events */
+    #evt_quickevent_ticket_info_box {
+        padding: 0;
+    }
 
 }
