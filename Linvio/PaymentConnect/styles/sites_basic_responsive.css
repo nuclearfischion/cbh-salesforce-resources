@@ -105,6 +105,11 @@
    margin-bottom:5px;
 }
 
+    /* Quick Events */
+    #evt_quickevent_ticket_info_box {
+        padding: 0;
+    }
+
 }
 @media all and (max-width: 350px) {
 
@@ -116,11 +121,6 @@
     max-width:350px;
     padding:0px;
     box-shadow:none; 
-    }
-
-    /* Quick Events */
-    #evt_quickevent_ticket_info_box {
-        padding: 0;
     }
 
 }
